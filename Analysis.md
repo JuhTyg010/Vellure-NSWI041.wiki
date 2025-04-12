@@ -14,8 +14,5 @@ A activity that is provided by the business and can be booked by a user
 ### User 
 A person that can book services provided by businesses
 
-### Registered User
-A user that is registered in the system so it we can save data about his previous orders
-
 ### Business
 A company that provides services for users
