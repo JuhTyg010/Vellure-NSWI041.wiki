@@ -1,7 +1,7 @@
 This page contains the analysis for the project
 
 # Domain Model
-**Placeholder for Domain Model**
+![image](https://raw.githubusercontent.com/JuhTyg010/Vellure-NSWI041/main/uml/uml-class-diagram.png)
 
 ## Classes
 
