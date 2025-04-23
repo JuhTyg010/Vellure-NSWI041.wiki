@@ -1,5 +1,19 @@
 This page contains the analysis for the project
 
+# Functional Requirements
+
+## Actors
+- User - TODO: add description
+- Business - TODO: add description
+
+## User Stories
+See the list of all the user stories [here](https://github.com/JuhTyg010/Vellure-NSWI041/issues?q=label%3A%22user%20story%22%20).
+
+## Use Cases
+See the list of all the use cases [here](https://github.com/JuhTyg010/Vellure-NSWI041/issues?q=label%3A%22use%20case%22).
+
+TODO: Add the use case diagram(s)
+
 # Domain Model
 ![image](https://raw.githubusercontent.com/JuhTyg010/Vellure-NSWI041/main/uml/uml-class-diagram.png)
 
