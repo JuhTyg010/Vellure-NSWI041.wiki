@@ -12,7 +12,7 @@ See the list of all the user stories [here](https://github.com/JuhTyg010/Vellure
 ## Use Cases
 See the list of all the use cases [here](https://github.com/JuhTyg010/Vellure-NSWI041/issues?q=label%3A%22use%20case%22).
 
-TODO: Add the use case diagram(s)
+TODO: Add the use case diagram(s) (e.g. add one more Use Case diagram for searching for services with recommendations for registered user etc...)
 
 # Domain Model
 ![image](https://raw.githubusercontent.com/JuhTyg010/Vellure-NSWI041/main/uml/uml-class-diagram.png)
