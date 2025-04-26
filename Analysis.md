@@ -3,8 +3,8 @@ This page contains the analysis for the project
 # Functional Requirements
 
 ## Actors
-- User - TODO: add description
-- Business - TODO: add description
+- User - A person who wants to get some service provided by a business
+- Business - An entity that provides a service
 
 ## User Stories
 See the list of all the user stories [here](https://github.com/JuhTyg010/Vellure-NSWI041/issues?q=label%3A%22user%20story%22%20).
@@ -23,7 +23,7 @@ TODO: Add the use case diagram(s) (e.g. add one more Use Case diagram for search
 A person that can book services provided by businesses
 
 ### Registered User
-TODO
+A user that has an account on our platform and stored preferences
 
 ### Business
 A company that provides services for users
@@ -32,19 +32,19 @@ A company that provides services for users
 A activity that is provided by the business and can be booked by a user
 
 ### Service Booking
-TODO
+A confirmed commitment by a user to get a service provided by a business
 
 ### Service Review
-TODO
+A feedback entry that describes a user's experience after getting a service
 
 ### Service Category
-TODO
+A specification of a service that allows user to selected a service he need
 
 ### Business Performance Stats
-TODO
+An analytical data that specifies of how good is business doing on our platform
 
 ### Time Slot
 A scheduled period that specifies a possible planned time for a service in the calendar
 
 ### Payment Method
-TODO
+A method of payment that specifies a way how user pays for his service
